@@ -12,7 +12,8 @@ const About = () => {
           </div>
           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam nobis eveniet saepe iste beatae minima.</p>
           <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam nobis eveniet saepe iste beatae minima.</p>
-          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam nobis eveniet saepe iste beatae minima.</p>
+          <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nam nobis eveniet saepe iste beatae minima.</p>  
+          
       </section>
     </div>
   )

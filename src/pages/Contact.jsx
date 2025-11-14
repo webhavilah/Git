@@ -39,7 +39,7 @@ const { register, handleSubmit, formState: { errors } } = useForm({
                 errors?.name && <p className='text-red-500'>*{errors.name.message}</p>
               }
             </div>
-
+ 
             <div className='flex flex-col'>
               <label className='text-sm'>Address</label>
               <input type="text"
