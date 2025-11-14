@@ -1,4 +1,12 @@
-body{
-    background-color: rgb(153, 231, 255);
-    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+@import "tailwindcss";
+
+
+html, body {
+  width: 100%;
+  /* height: 100%; */
+  margin: 0 !important;
+  overflow-x: hidden;
+  background-color: #3B3B3F;
+  color: #ffffff;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
 }

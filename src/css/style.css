@@ -1,3 +1,6 @@
+body{
+    margin: 20px;
+}
 .main{
     height: auto;
     display: flex;
@@ -53,4 +56,6 @@
 img{
     background-size: cover;
     width: 450px;
+    margin-top: 25px;
+    border-radius: 5px;
 }
