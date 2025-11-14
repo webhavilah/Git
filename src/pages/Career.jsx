@@ -29,7 +29,7 @@ const Career = () => {
         <button className="px-10 py-3 bg-blue-600 text-white rounded-lg font-bold hover:bg-blue-700 transition">
           Apply Now
         </button>
-      </section>   <div className=""></div>
+      </section>
 
     </div>
   )
