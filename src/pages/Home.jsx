@@ -114,8 +114,12 @@ const Home = () => {
 
         </form>
       </section>
-      <p>Lorem, ipsum dolor.</p>
+<div className="">
+    <li>Home</li>
+    <li>Home</li>
+    <li>Home</li>
 
+</div>
       <section className="bg-white h-[80vh] flex justify-center items-center flex-col space-y-10">
         <h2 className="text-5xl font-semibold text-blue-600">Careers</h2>
         <p className="max-w-2xl text-center text-gray-700">
