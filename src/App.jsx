@@ -33,13 +33,14 @@ import Contact from './pages/Contact'
 import Navbar from './components/ui/Navbar'
 import About from './pages/About'
 import Career from './pages/Career'
+import NewBranchFile from './components/ui/NewBranchFile'
 
 const App = () => {
   return (
     <Router>
-      <Navbar/>
+      {/* <Navbar/> */}
       <Routes>
-        <Route index element={<Home/>}/>
+        {/* <Route index element={<Home/>}/> */}
         <Route path='/about' element={<About/>}/>
         <Route path='/contact' element={<Contact/>}/>
         <Route path='/career' element={<Career/>}/>
@@ -104,7 +105,7 @@ const App = () => {
 
     {/* <FormAssignmentTwo/> */}
 
-
+    <NewBranchFile/>
      </div>
     </Router>
   )

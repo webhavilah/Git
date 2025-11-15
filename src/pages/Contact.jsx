@@ -83,7 +83,7 @@ const { register, handleSubmit, formState: { errors } } = useForm({
           </div>
 
 
-          <input type="submit" className='text-white px-6 mt-3 py-2 text-sm font-bold bg-green-500 rounded-sm w-[100%]' />
+          <input type="submit" className='text-white px-6 mt-3 py-2 text-xl font-bold bg-green-500 rounded-sm w-[100%]' />
 
         </form>
       </section>
