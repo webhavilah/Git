@@ -65,7 +65,7 @@ const Home = () => {
               <input type="text"
                 {...register("name")}
                 placeholder='enter your name'
-                className='w-96 px-2 py-1 text-sm border-gray-700 border-2 outline-none rounded-sm'
+                className='w-96 px-2 py-1 text-sm border-white border outline-none rounded-sm placeholder:text-gray-100'
               />
               {
                 errors?.name && <p className='text-red-500'>*{errors.name.message}</p>
@@ -77,7 +77,7 @@ const Home = () => {
               <input type="text"
                 {...register("address")}
                 placeholder='enter your address'
-                className='w-96 px-2 py-1 text-sm border-gray-700 border-2 outline-none rounded-sm'
+                className='w-96 px-2 py-1 text-sm border-white border outline-none rounded-sm placeholder:text-gray-100'
               />
               {
                 errors?.address && <p className='text-red-500'>*{errors.address.message}</p>
@@ -89,7 +89,7 @@ const Home = () => {
               <input type="text"
                 {...register("phonenumber")}
                 placeholder='enter your phone number'
-                className='w-96 px-2 py-1 text-sm border-gray-700 border-2 outline-none rounded-sm'
+                className='w-96 px-2 py-1 text-sm border-white border outline-none rounded-sm placeholder:text-gray-100'
               />
               {
                 errors?.phonenumber && <p className='text-red-500'>*{errors.phonenumber.message}</p>
@@ -101,7 +101,7 @@ const Home = () => {
               <input type="text"
                 {...register("email")}
                 placeholder='enter your email'
-                className='w-96 px-2 py-1 text-sm border-gray-700 border-2 outline-none rounded-sm'
+                className='w-96 px-2 py-1 text-sm border-white border outline-none rounded-sm placeholder:text-gray-100'
               />
               {
                 errors?.email && <p className='text-red-500'>*{errors.email.message}</p>
